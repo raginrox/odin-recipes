@@ -1,0 +1,18 @@
+* {
+  color: rgb(245, 6, 245);
+}
+div {
+  color: rgb(0, 0, 0);
+}
+.alert-text {
+  color: rgb(255, 0, 0);
+} 
+#rpg {
+  color: rgb(0, 255, 0);
+}
+.subsection.header {
+  color: rgb(0, 0, 255);
+}
+.pew#pow {
+  color: rgb(255, 255, 0);
+}
